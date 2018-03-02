@@ -1,1 +1,1 @@
-Welcome to the kb wiki!
+Baza wiedzy ***HyperOne***
