@@ -1,5 +1,5 @@
   * [Home](./Home)
-  * Obrazy
+  * Rekomendowane Obrazy
     * [Wprowadzenie](./Obrazy%3A-Wprowadzenie)
     * [Linux](./Obrazy%3A-Linux)
     * [MS Windows](./Obrazy%3A-MS-Windows)
