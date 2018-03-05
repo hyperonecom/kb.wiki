@@ -12,9 +12,11 @@ Obrazy zawierają wszystkie dostępne aktualizacje bezpieczeństwa dzięki codzi
 
 ## Pierwsze uruchomienie
 
-Obrazy MS Windows przygotowane są z wykorzystaniem `Sysprep` w związku z czym pierwsze uruchomienie serwera może zająć do 5min ze względu na konfigurowanie się systemu operacyjnego.
+Obrazy MS Windows przygotowane są z wykorzystaniem `Sysprep` w związku z czym pierwsze uruchomienie serwera może zająć do 10min ze względu na konfigurowanie się systemu operacyjnego.
 
 ## GCEWindowsAgent
+
+W obrazach z systemem MS Windows wykorzystujemy [GCEWindows Agent](https://github.com/GoogleCloudPlatform/compute-image-windows) w celu ***wczesnej konfiguracji***.
 
 Pozwala on podczas pierwszego uruchomienia serwera na:
 * Skonfigurowanie nazwy serwera
@@ -33,8 +35,6 @@ W celu zmiany hasła dla użytkownika Administrator należy użyć cli:
 h1 vm passwordreset --user Administrator <nazwa lub id serwera>
 ```
 lub jeśli to dotyczy pierwszego logowania użyć Konsoli dostępnej w panelu ***HyperOne***.
-
-### Wyłączenie GCEWindowsAgent
 
 ## Konfiguracja Sieci
 
